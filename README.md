@@ -13,6 +13,7 @@ submitted as each one lands.
 ## Posts
 
 - https://x.com/leo_thoomaz/status/2136603354302394869
+- https://x.com/leo_thoomaz/status/2136618818621649019
 
 ## Run
 
